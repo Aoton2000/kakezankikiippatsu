@@ -1,0 +1,2 @@
+# kakezankikiippatsu
+privacy policy
